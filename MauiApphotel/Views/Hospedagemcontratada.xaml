@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApphotel.Views.Hospedagemcontratada"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="{StaticResource PrimaryDark}">
+
+    <VerticalStackLayout VerticalOptions="CenterAndExpand">
+        <Label  
+            Text="Hospedagem Contratada"
+            FontFamily="IndieFlowerRegular"
+            FontSize="50"
+            TextColor="{StaticResource Primary}"
+            HorizontalTextAlignment="Center" />
+
+        <Border Stroke="LightGray" StrokeThickness="1" BackgroundColor="White" Padding="10" Margin="15,0">
+            <HorizontalStackLayout Spacing="20">
+                <HorizontalStackLayout>
+                    <Label Text="Adultos: " />
+                    <Label Text="{Binding NumeroAdultos}" 
+                           TextColor="{StaticResource Primary}" />
+                </HorizontalStackLayout>
+                <HorizontalStackLayout>
+                    <Label Text="Crianças: " />
+                    <Label Text="{Binding NumeroCriancas}" 
+                           TextColor="{StaticResource Primary}" />
+                </HorizontalStackLayout>
+            </HorizontalStackLayout>
+        </Border>
+
+        <Border Stroke="LightGray" StrokeThickness="1" BackgroundColor="White" Padding="10" Margin="15,0">
+            <Grid ColumnDefinitions="*, *, *"
+                  RowDefinitions="Auto, Auto">
+                <Label Grid.Row="0" Grid.Column="0" Text="Check-in:" />
+                <Label Grid.Row="0" Grid.Column="1" Text="Check-out: " />
+                <Label Grid.Row="0" Grid.Column="2" Text="Estadia:" />
+
+                <Label Grid.Row="1" Grid.Column="0" Text="21/02/2000" />
+                <Label Grid.Row="1" Grid.Column="1" Text="23/02/2000 " />
+                <Label Grid.Row="1" Grid.Column="2" Text="3" />
+            </Grid>
+        </Border>
+
+        <Border Stroke="LightGray" StrokeThickness="1" BackgroundColor="White" Padding="10" Margin="15,0">
+            <VerticalStackLayout>
+                <Label Text="Valor Total:" />
+                <Label Text="{Binding QuartoSelecionado}" 
+                       TextColor="{StaticResource Primary}" />
+            </VerticalStackLayout>
+        </Border>
+
+        <Button Text="Voltar" 
+                BackgroundColor="{StaticResource Primary}"
+                HorizontalOptions="Center"
+                TextColor="White"
+                FontAttributes="Bold"
+                CornerRadius="10"
+                Margin="15,0" 
+                Clicked="Button_Clicked"/>
+
+    </VerticalStackLayout> 
+    
+    
+</ContentPage>
