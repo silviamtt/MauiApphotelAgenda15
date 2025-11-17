@@ -1,3 +1,5 @@
+using MauiApphotel.Models;
+
 namespace MauiApphotel.Views;
 
 public partial class Contratacaodahospedagem : ContentPage
@@ -17,9 +19,22 @@ public partial class Contratacaodahospedagem : ContentPage
 
     }
     private async void Button_Avançar_Clicked(object sender, EventArgs e)
-    {
-        await Navigation.PushAsync(new MauiApphotel.Views.Hospedagemcontratada());
+    {  
+            Hospedagem h = new Hospedagem
+            {
+                QuartoSelecionado = (Quarto)pck_quarto.SelectedItem,
+                QntAdultos = Convert.ToInt32(stp_adultos.Value),
+                QntCriancas = Convert.ToInt32(stp_criancas.Value),
+                DataCheckIn = (DateTime)dtpck_checkin.Date,
+                DataCheckOut = (DateTime)dtpck_checkout.Date,
+            };
+       
+            await Navigation.PushAsync(new MauiApphotel.Views.Hospedagemcontratada()
+            {
+                BindingContext = h
+            });
     }
+
     private async void Button_Sobre_Clicked(object sender, EventArgs e)
     {
         await Navigation.PushAsync(new MauiApphotel.Views.Sobre());

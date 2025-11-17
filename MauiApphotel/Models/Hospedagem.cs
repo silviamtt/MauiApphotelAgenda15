@@ -17,14 +17,14 @@ namespace MauiApphotel.Models
             get => DataCheckOut.Subtract(DataCheckIn).Days;
         }
 
-        public double CalcularValorTotal
+        public double ValorTotal
         {
             get
             {
-                double valorAdultos = QntAdultos * QuartoSelecionado.ValorDiariaAdulto * Estadia;
-                double valorCriancas = QntCriancas * QuartoSelecionado.ValorDiariaCrianca * Estadia;
+                double valor_adultos = QntAdultos * QuartoSelecionado.ValorDiariaAdulto;
+                double valor_criancas = QntCriancas * QuartoSelecionado.ValorDiariaCrianca;
 
-                double total = (valorAdultos + valorCriancas);
+                double total = (valor_adultos + valor_criancas) * Estadia;
                 return total;
 
             }

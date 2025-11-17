@@ -7,18 +7,18 @@
              BackgroundColor="{StaticResource PrimaryDark}">
 
     <VerticalStackLayout VerticalOptions="Center"
-        Padding="15"
-        Spacing="20">
+        Padding="05"
+        Spacing="05">
 
         <Label 
-            Text="Cálculo da Diária"
+            Text="Cálculo da Diária do Hotel Violeta"
             FontFamily="IndieFlowerRegular"
             FontSize="50"
             TextColor="{StaticResource Primary}"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
 
-        <Border Stroke="LightGray" StrokeThickness="1" BackgroundColor="White" Padding="10" Margin="0,0,0,0">
+        <Border Stroke="LightGray" StrokeThickness="1" BackgroundColor="White" Padding="05" Margin="0,0,0,0">
             <VerticalStackLayout>
                 <Grid RowDefinitions="Auto, Auto"
                       ColumnDefinitions="*, *, 2*">
@@ -59,7 +59,7 @@
                         Title="Selecione sua Acomodação"
                         ItemDisplayBinding="{Binding Descricao}"/>
 
-                <Border Padding="10"
+                <Border Padding="05"
                        Margin="10">
                     <VerticalStackLayout>
                         <Label Text="Período da Estadia" />

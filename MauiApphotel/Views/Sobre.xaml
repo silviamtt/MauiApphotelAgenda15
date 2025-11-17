@@ -7,11 +7,20 @@
     
     <VerticalStackLayout>
         <Label 
-            Text="Desenvolvido por Silvia MTT, em 11/2025, utilizando o Visual Studio 2026!"
+            Text="Desenvolvido por:
+            Silvia MTT, em 11/2025, 
+            utilizando o Visual Studio 2026!"
             VerticalOptions="Center" 
             HorizontalOptions="Center"
             FontFamily="IndieFlowerRegular"
             FontSize="50"
             TextColor="{StaticResource Primary}" />
+
+        <Button Text="Voltar"
+        BackgroundColor="{StaticResource Gray300}"
+        TextColor="{StaticResource Black}" 
+        HorizontalOptions="Center"
+        Clicked="Button_Clicked"/>
+        
     </VerticalStackLayout>
 </ContentPage>
